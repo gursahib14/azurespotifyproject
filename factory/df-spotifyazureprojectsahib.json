@@ -1,0 +1,16 @@
+{
+	"name": "df-spotifyazureprojectsahib",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3c509f76-dc58-4a11-bff7-fed38f4366fc",
+		"tenantId": "34efcc33-521b-4d79-b5dc-09f8ed97154f"
+	}
+}
